@@ -24,6 +24,30 @@
           "value": "它表明在此类测量中 W 态仅用一个中心节点永不产生违背,与 Horodecki–Horodecki–Horodecki (1995) 的 CHSH 判据一致。\n\n忽略一个节点后,只出现被忽略节点指标为零的期望向量,即恰有一个非零指标的向量与两个指标都为零的向量;前者长度平方至多为九分之四,后者长度平方恰为九分之一。沿第一、第二坐标轴、长度为三分之二的两个正交向量取到九分之八。另一节点由量子比特置换对称性得出,噪声使值乘以可见度的平方。"
         }
       },
+      "review": {
+        "boundary_cases": "Indices $\\mu=0$ or $\\mu'=0$ and repeated indices included; $v=0$ gives 0.",
+        "correspondence": {
+          "conclusion": "$N_A=N_C=2\\sqrt2/3<1$ for W; $N_A(\\rho_v)=N_C(\\rho_v)=2\\sqrt2\\,v/3$.",
+          "correspondence": "The source proof defines ignoring Charlie as restricting both pairs to ν=ν'=0, and ignoring Alice as μ=μ'=0 by symmetry. `nASqSet` and `nCSqSet` encode exactly these restrictions. The unused frame is still existentially quantified, but this is harmless because `frameObs _ 0 = 1` does not depend on it and the frames are non-empty. The target asserts that both restricted maxima for ρ_W are attained and equal 8/9, that their square roots are 2√2/3, and that 2√2/3<1. For every v∈[0,1] it asserts that the maxima for ρ_v are v²·8/9 with roots 2√2·v/3. This matches \"N_A=N_C=2√2/3<1; for ρ_v it is 2√2 v/3\" exactly.",
+          "definitions": "As in c1/c2. $N_A(\\rho)^2$ is the maximum in Eq. (opt) restricted to $\\nu=\\nu'=0$ (Charlie ignored, $C_0=\\mathbf 1$); $N_C(\\rho)^2$ the maximum restricted to $\\mu=\\mu'=0$. $\\rho_v=v\\rho_W+(1-v)\\mathbf1/8$.",
+          "hypotheses": "$0\\le v\\le1$ for the noisy statement.",
+          "reviewer": "site-review-bWJ2X9SuqAfJZlo2lGDdiRlocb5nnU0n5uo7JfmfrwM",
+          "scope": "Original curated target direct-1c2b2b7956fd3901d694e25c / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "With $\\tau$, $\\Lambda$ and the maximum as in c1, let $N_A(\\rho)^2$ be the maximum restricted to $\\nu=\\nu'=0$ (Charlie ignored, $C_0=\\mathbf 1$) and $N_C(\\rho)^2$ the maximum restricted to $\\mu=\\mu'=0$; indices $0$ and repeated indices are allowed. Statement: for $\\rho_W$ both maxima are attained and equal $8/9$, so $N_A=N_C=2\\sqrt2/3<1$; for $\\rho_v=v\\rho_W+(1-v)\\mathbf1/8$, $0\\le v\\le1$, both equal $8v^2/9$, so $N_A=N_C=2\\sqrt2\\,v/3$."
+        },
+        "dependencies": "Bound (idbound): $|\\tau_{i0}|^2\\le4/9$, $|\\tau_{00}|^2=1/9$; qubit-permutation symmetry of W; Horodecki et al. (1995) as alternative route.",
+        "domains": "Frames $e$ (and $f$, irrelevant once its indices are 0), indices $\\mu,\\mu'$ (resp. $\\nu,\\nu'$) in $\\{0,1,2,3\\}$, orthonormal $n,n'\\in\\mathbb R^3$, $v\\in[0,1]$.",
+        "evidence": {
+          "audit_sha256": "7ee5b60943ae56417f41b5a6259053adb04289f310acabb40e3fa2ff0e29030b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c7bcb67b0301bc615741d1c9bbaa1b047480cc109a9e854d8c8816b38b6cdb72"
+        },
+        "nonvacuity": "Source witness: $e_1=x$, $e_2=y$ give orthogonal vectors $2x/3$, $2y/3$ attaining $8/9$.",
+        "preparer": "site-publication-5a200e0aee2fa2cfc135fd024089c39bc73f5f42",
+        "reviewer": "site-review-bWJ2X9SuqAfJZlo2lGDdiRlocb5nnU0n5uo7JfmfrwM",
+        "source_sha256": "77ad6897d14d045a2cd61c1b732b713546bd8a01b7bc144e8fd4264d851bc049",
+        "target_digest": "06e5bf57e735098f34308be2882ff1d2b48e2bc5ab81f4a02e79439269eab2f8"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "5a200e0aee2fa2cfc135fd024089c39bc73f5f42",
         "sha256": "77ad6897d14d045a2cd61c1b732b713546bd8a01b7bc144e8fd4264d851bc049"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "06e5bf57e735098f34308be2882ff1d2b48e2bc5ab81f4a02e79439269eab2f8"
     }
   }
