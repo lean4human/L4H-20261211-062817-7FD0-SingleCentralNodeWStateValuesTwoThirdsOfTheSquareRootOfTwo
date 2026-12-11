@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-062817-7FD0-SingleCentralNodeWStateValuesTwoThirdsOfTheSquareRootOfTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "With $\\tau$, $\\Lambda$ and the maximum as in c1, let $N_A(\\rho)^2$ be the maximum restricted to $\\nu=\\nu'=0$ (Charlie ignored, $C_0=\\mathbf 1$) and $N_C(\\rho)^2$ the maximum restricted to $\\mu=\\mu'=0$; indices $0$ and repeated indices are allowed. Statement: for $\\rho_W$ both maxima are attained and equal $8/9$, so $N_A=N_C=2\\sqrt2/3<1$; for $\\rho_v=v\\rho_W+(1-v)\\mathbf1/8$, $0\\le v\\le1$, both equal $8v^2/9$, so $N_A=N_C=2\\sqrt2\\,v/3$.",
+          "title": "Single-central-node W-state values: two thirds of the square root of two",
+          "value": "It shows W states never give a violation with one central node in this class, consistent with the Horodecki–Horodecki–Horodecki (1995) CHSH criterion.\n\nWith one node ignored, only the expectation vectors whose index for the ignored node is zero occur, namely those with exactly one nonzero index and the one with both indices zero; the former have squared length at most four ninths and the latter has squared length exactly one ninth. Two orthogonal vectors of length two thirds along the first and second axes attain eight ninths. The other node follows by qubit-permutation symmetry, and noise scales the value by the square of the visibility."
+        },
+        "zh": {
+          "statement": "$\\tau$、$\\Lambda$ 及最大值的定义同 c1。令 $N_A(\\rho)^2$ 为限制在 $\\nu=\\nu'=0$(忽略 Charlie,$C_0=\\mathbf 1$)时的最大值,$N_C(\\rho)^2$ 为限制在 $\\mu=\\mu'=0$ 时的最大值;允许指标 $0$ 与重复指标。命题:对 $\\rho_W$,两个最大值均可取到且等于 $8/9$,故 $N_A=N_C=2\\sqrt2/3<1$;对 $\\rho_v=v\\rho_W+(1-v)\\mathbf1/8$($0\\le v\\le1$),两者均等于 $8v^2/9$,故 $N_A=N_C=2\\sqrt2\\,v/3$。",
+          "title": "W 态单中心节点值:2 的平方根的三分之二",
+          "value": "它表明在此类测量中 W 态仅用一个中心节点永不产生违背,与 Horodecki–Horodecki–Horodecki (1995) 的 CHSH 判据一致。\n\n忽略一个节点后,只出现被忽略节点指标为零的期望向量,即恰有一个非零指标的向量与两个指标都为零的向量;前者长度平方至多为九分之四,后者长度平方恰为九分之一。沿第一、第二坐标轴、长度为三分之二的两个正交向量取到九分之八。另一节点由量子比特置换对称性得出,噪声使值乘以可见度的平方。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 194–195, 200",
+        "path": "README.md",
+        "prior_credit": "Reproved by Haobo Ma and Wenlin Zhang; the prior result is Horodecki, Horodecki and Horodecki (1995), applied through the CHSH reduction of Chakrabarty and Kundu (2026), Section III B.",
+        "revision": "5a200e0aee2fa2cfc135fd024089c39bc73f5f42",
+        "sha256": "77ad6897d14d045a2cd61c1b732b713546bd8a01b7bc144e8fd4264d851bc049"
+      },
+      "state": "preparing",
+      "target_digest": "06e5bf57e735098f34308be2882ff1d2b48e2bc5ab81f4a02e79439269eab2f8"
+    }
+  }
 }
